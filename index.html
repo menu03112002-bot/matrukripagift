@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matrukripa Archies Gift Shop | Vedic Gift Hampers &amp; Everlasting Bouquets</title>
+  <meta name="description" content="Matrukripa Archies Gift Shop — Vedic Gift Hampers presents handcrafted gift hampers (from ₹999), customised non-fresh-flower bouquets (from ₹499), personalised photo mugs, and executive diaries in Sawai Madhopur. Order directly on WhatsApp." />
+  <meta name="theme-color" content="#FBF7F1" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%232C221B'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23DFC18B'%3EM%3C/text%3E%3C/svg%3E" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Matrukripa Archies Gift Shop — Vedic Gift Hampers" />
+  <meta property="og:description" content="Bespoke gift hampers, everlasting bouquets (no fresh flowers), photo mugs, and corporate diaries for birthdays, anniversaries, Valentine's Day &amp; every celebration." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Refined Editorial Serif + Clean Geometric Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Announcement Strip -->
+  <div class="announcement-bar" role="region" aria-label="Store highlights">
+    <p>
+      Everlasting bouquets (zero fresh flowers) &nbsp;·&nbsp; Custom hampers from <strong>₹999</strong> &nbsp;·&nbsp; Direct WhatsApp ordering:
+      <a href="https://wa.me/917014514790?text=Hello%20Matrukripa%20Archies%20Gift%20Shop%2C%20I%20would%20like%20to%20order%20a%20gift." target="_blank" rel="noopener">+91 7014514790</a>
+    </p>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-logo" aria-label="Matrukripa Archies Gift Shop Home">
+        <span class="brand-monogram" aria-hidden="true">M</span>
+        <span class="brand-text">
+          <span class="brand-name">Matrukripa</span>
+          <span class="brand-sub">Archies Gift Shop</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a href="#hampers" class="nav-link">Gift Hampers</a>
+        <a href="#bouquets" class="nav-link">Bouquets</a>
+        <a href="#cups" class="nav-link">Cups</a>
+        <a href="#business" class="nav-link">Business</a>
+        <a href="#our-story" class="nav-link">Our Story</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://wa.me/917014514790?text=Hello%20Matrukripa%20Archies%20Gift%20Shop%2C%20I%20want%20to%20enquire%20about%20a%20custom%20gift."
+          target="_blank"
+          rel="noopener"
+          class="btn btn-whatsapp btn-sm header-wa-btn"
+          id="header-whatsapp-btn"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.38-.15-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.51-.09.19-.14.31-.29.48-.14.17-.31.38-.44.51-.14.14-.29.3-.13.59.17.29.75 1.23 1.61 1.99 1.11.99 2.04 1.3 2.33 1.44.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/>
+          </svg>
+          <span>Order on WhatsApp</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#hampers" class="mobile-nav-link">Gift Hampers <span>From ₹999</span></a>
+        <a href="#bouquets" class="mobile-nav-link">Bouquets <span>From ₹499</span></a>
+        <a href="#cups" class="mobile-nav-link">Custom Cups <span>Photo Mugs</span></a>
+        <a href="#business" class="mobile-nav-link">Business &amp; Diaries <span>Corporate</span></a>
+        <a href="#our-story" class="mobile-nav-link">Our Story</a>
+        <a href="#contact" class="mobile-nav-link">Contact &amp; Map</a>
+        <a
+          href="https://wa.me/917014514790?text=Hello%20Matrukripa%20Archies%20Gift%20Shop%2C%20I%20would%20like%20to%20place%20a%20custom%20order."
+          target="_blank"
+          rel="noopener"
+          class="btn btn-whatsapp mobile-drawer-cta"
+        >
+          WhatsApp +91 7014514790
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top" aria-label="Welcome">
+      <div class="hero-media">
+        <img
+          src="assets/images/hero_gift_hamper.jpg"
+          alt="Curated Vedic Gift Hamper with satin everlasting rose bouquet, ceramic mug, scented candle, and wax-sealed greeting card"
+          class="hero-img"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="hero-kicker">Vedic Gift Hampers presents</p>
+          <h1 class="hero-title">Gifts wrapped in warmth, crafted to last forever.</h1>
+          <p class="hero-message">
+            Some moments deserve more than a passing gesture. From thoughtfully curated occasion hampers to handcrafted everlasting bouquets made without fresh flowers, every box carries your emotions, memories, and blessings — long after the celebration ends.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#hampers" class="btn btn-primary btn-lg" id="hero-shop-now">
+              Shop Now
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#bouquets" class="btn btn-outline btn-lg" id="hero-explore-bouquets">
+              Custom Bouquets
+            </a>
+          </div>
+
+          <ul class="hero-occasions" aria-label="Occasions we craft for">
+            <li>Birthdays</li>
+            <li>Anniversaries</li>
+            <li>Valentine's Day</li>
+            <li>Weddings</li>
+            <li>Corporate Gifting</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Highlights Strip -->
+    <section class="highlights-strip" aria-label="Why shop with us">
+      <div class="container highlights-grid">
+        <div class="highlight-item">
+          <span class="highlight-num">01</span>
+          <div>
+            <h2>No Fresh Flowers</h2>
+            <p>Chocolate, satin ribbon &amp; keepsake bouquets that never wilt.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-num">02</span>
+          <div>
+            <h2>Tailored to Your Budget</h2>
+            <p>Custom bouquets from ₹499 and curated hampers from ₹999.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-num">03</span>
+          <div>
+            <h2>Instant WhatsApp Customizing</h2>
+            <p>Share colors, names, photos &amp; messages directly with our shop.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-num">04</span>
+          <div>
+            <h2>Trusted Local Atelier</h2>
+            <p>Hand-packed with care near Ranthambore Circle, Sawai Madhopur.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: Gift Hampers -->
+    <section class="section section-hampers" id="hampers" aria-labelledby="hampers-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 &nbsp;·&nbsp; Curated Boxes</span>
+          <h2 id="hampers-heading" class="section-title">Gift Hampers</h2>
+          <p class="section-subtitle">
+            Thoughtfully layered surprise boxes filled with chocolates, keepsakes, accessories, perfumes, and personal notes — customised for every milestone. <strong>Starting at ₹999.</strong>
+          </p>
+        </div>
+
+        <!-- Pinterest Gallery for Gift Hampers -->
+        <div class="hampers-gallery reveal">
+          <article class="product-card" data-lightbox-src="assets/images/hamper_1.jpg" data-lightbox-title="Pink Birthday Surprise Hamper" data-lightbox-caption="Curated pastel birthday keepsake box with chocolates, jewellery, hand cream, fragrance, satin scrunchie, and custom bunting. Starting from ₹999.">
+            <div class="product-img-wrap product-img-square">
+              <img src="assets/images/hamper_1.jpg" alt="Pink Birthday Surprise Gift Hamper box with chocolates, jewellery, perfume, and satin scrunchie" />
+              <span class="price-tag">From ₹999</span>
+              <button type="button" class="zoom-hint" aria-label="View Pink Birthday Surprise Hamper photo larger">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span class="product-category">Birthday Special</span>
+                <span class="product-ref">Ref: Vedic Pastel Box</span>
+              </div>
+              <h3>Pink Birthday Surprise Box</h3>
+              <p>A dreamy keepsake box packed with chocolates, delicate jewellery, fragrance, self-care treats, and a customised birthday banner.</p>
+              <div class="product-card-actions">
+                <button type="button" class="btn btn-soft btn-sm js-select-hamper" data-occasion="Birthday" data-desc="Pink Birthday Surprise Box style with chocolates, perfume, jewellery, and satin scrunchie">Customize This Style</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-lightbox-src="assets/images/hamper_2.jpg" data-lightbox-title="Midnight Chocolate &amp; Everlasting Rose Box" data-lightbox-caption="Matte black luxury box paired with a handcrafted satin red-rose bouquet, KitKat, Dairy Milk, Melody, bow jewellery set, and satin scrunchies. Starting from ₹999.">
+            <div class="product-img-wrap product-img-square">
+              <img src="assets/images/hamper_2.jpg" alt="Black luxury birthday gift box featuring a mini everlasting satin rose bouquet, KitKat, Dairy Milk, jewellery, and scrunchies" />
+              <span class="price-tag">From ₹999</span>
+              <button type="button" class="zoom-hint" aria-label="View Midnight Chocolate &amp; Rose Box photo larger">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span class="product-category">Bestseller · Birthday / Valentine's</span>
+                <span class="product-ref">Ref: Noir Rose Box</span>
+              </div>
+              <h3>Midnight Chocolate &amp; Rose Box</h3>
+              <p>Matte black presentation box with a mini everlasting satin rose bouquet, assorted chocolates, bow jewellery, claw clip, and scrunchies.</p>
+              <div class="product-card-actions">
+                <button type="button" class="btn btn-soft btn-sm js-select-hamper" data-occasion="Birthday" data-desc="Midnight Chocolate & Rose Box style with black wrap, mini satin rose bouquet, KitKat, Dairy Milk, jewellery and scrunchies">Customize This Style</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 4-Column Custom Gift Hamper Builder -->
+        <div class="builder-panel reveal" id="hamper-builder" aria-labelledby="hamper-builder-title">
+          <div class="builder-head">
+            <h3 id="hamper-builder-title">Design Your Custom Gift Hamper</h3>
+            <p>Complete the four simple boxes below and send your order directly to us on WhatsApp.</p>
+          </div>
+
+          <form class="hamper-four-cols" id="hamper-form" novalidate>
+            <!-- Column 1: Choose Price -->
+            <div class="builder-box" id="hamper-col-price">
+              <div class="builder-step">
+                <span class="step-index">1</span>
+                <label for="hamper-custom-price">Choose Price</label>
+              </div>
+              <p class="box-hint">Starting price <strong>₹999</strong>. Pick a budget or enter your own.</p>
+              <div class="choice-grid" role="radiogroup" aria-label="Gift hamper price">
+                <button type="button" class="choice-pill active" data-price="999">₹999</button>
+                <button type="button" class="choice-pill" data-price="1499">₹1,499</button>
+                <button type="button" class="choice-pill" data-price="1999">₹1,999</button>
+                <button type="button" class="choice-pill" data-price="2999">₹2,999</button>
+                <button type="button" class="choice-pill" data-price="3999">₹3,999</button>
+                <button type="button" class="choice-pill" data-price="4999">₹4,999+</button>
+              </div>
+              <div class="input-group">
+                <span class="input-prefix">₹</span>
+                <input
+                  type="number"
+                  id="hamper-custom-price"
+                  name="hamperPrice"
+                  min="999"
+                  step="100"
+                  value="999"
+                  placeholder="999"
+                  aria-label="Custom hamper budget in INR"
+                />
+              </div>
+              <p class="field-error" id="hamper-price-error" role="alert" hidden>Minimum hamper price is ₹999.</p>
+            </div>
+
+            <!-- Column 2: Occasion -->
+            <div class="builder-box" id="hamper-col-occasion">
+              <div class="builder-step">
+                <span class="step-index">2</span>
+                <label for="hamper-occasion">Occasion</label>
+              </div>
+              <p class="box-hint">Who &amp; what are we celebrating?</p>
+              <select id="hamper-occasion" name="hamperOccasion" class="form-control">
+                <option value="Birthday">Birthday</option>
+                <option value="Anniversary">Anniversary</option>
+                <option value="Valentine's Day">Valentine's Day</option>
+                <option value="Wedding / Trousseau">Wedding / Trousseau</option>
+                <option value="Festive / Diwali">Festive / Diwali</option>
+                <option value="Mother's / Father's Day">Mother's / Father's Day</option>
+                <option value="Congratulations / Farewell">Congratulations / Farewell</option>
+                <option value="Rakhi / Sibling Gift">Rakhi / Sibling Gift</option>
+                <option value="Other Special Day">Other Special Day</option>
+              </select>
+
+              <div class="recipient-chips" role="group" aria-label="Recipient preference">
+                <span class="mini-label">Gifting for:</span>
+                <div class="chip-row">
+                  <button type="button" class="tag-chip active" data-recipient="Her">Her</button>
+                  <button type="button" class="tag-chip" data-recipient="Him">Him</button>
+                  <button type="button" class="tag-chip" data-recipient="Couple">Couple</button>
+                  <button type="button" class="tag-chip" data-recipient="Family">Family</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Column 3: Write Description -->
+            <div class="builder-box" id="hamper-col-desc">
+              <div class="builder-step">
+                <span class="step-index">3</span>
+                <label for="hamper-description">Write Description</label>
+              </div>
+              <p class="box-hint">Colors, favourite chocolates, add-ons, name card, or date needed.</p>
+              <textarea
+                id="hamper-description"
+                name="hamperDescription"
+                class="form-control form-textarea"
+                rows="4"
+                placeholder="Example: Black & gold box with KitKat, Dairy Milk, perfume, satin rose, and a birthday card for Priya."
+              ></textarea>
+              <div class="quick-adds" aria-label="Quick ideas to add">
+                <button type="button" class="mini-chip js-hamper-add" data-add="Add chocolates">+ Chocolates</button>
+                <button type="button" class="mini-chip js-hamper-add" data-add="Include greeting card">+ Card</button>
+                <button type="button" class="mini-chip js-hamper-add" data-add="Add perfume/self-care">+ Perfume</button>
+                <button type="button" class="mini-chip js-hamper-add" data-add="Add photo polaroids">+ Polaroids</button>
+              </div>
+            </div>
+
+            <!-- Column 4: Send on WhatsApp -->
+            <div class="builder-box builder-box-send" id="hamper-col-send">
+              <div class="builder-step">
+                <span class="step-index">4</span>
+                <span>Send on WhatsApp</span>
+              </div>
+              <p class="box-hint">Ready to confirm? Send your hamper details directly to our team.</p>
+
+              <div class="summary-preview" aria-live="polite">
+                <div class="summary-row">
+                  <span>Budget</span>
+                  <strong id="hamper-sum-price">₹999</strong>
+                </div>
+                <div class="summary-row">
+                  <span>Occasion</span>
+                  <strong id="hamper-sum-occasion">Birthday (For Her)</strong>
+                </div>
+                <div class="summary-note" id="hamper-sum-desc">Custom box curated to your preferences.</div>
+              </div>
+
+              <button type="submit" class="btn btn-whatsapp btn-block" id="hamper-whatsapp-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.38-.15-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.51-.09.19-.14.31-.29.48-.14.17-.31.38-.44.51-.14.14-.29.3-.13.59.17.29.75 1.23 1.61 1.99 1.11.99 2.04 1.3 2.33 1.44.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/>
+                </svg>
+                Send on WhatsApp
+              </button>
+              <button type="button" class="copy-link-btn" id="hamper-copy-btn">Copy order message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Customised Bouquets (Non-Fresh-Flower) -->
+    <section class="section section-alt" id="bouquets" aria-labelledby="bouquets-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 &nbsp;·&nbsp; Lasting Creations · Not Fresh Flowers</span>
+          <h2 id="bouquets-heading" class="section-title">Customised Bouquets</h2>
+          <p class="section-subtitle">
+            Crafted to stay beautiful forever — our bouquets are <strong>never made from perishable fresh flowers</strong>. Choose chocolate bouquets, handcrafted satin/artificial blooms, or luxury wrapped gift arrangements starting at <strong>₹499</strong>.
+          </p>
+        </div>
+
+        <!-- 3-Column Pinterest Bouquet Gallery -->
+        <div class="grid-3 reveal">
+          <article class="product-card" data-lightbox-src="assets/images/bouquet_1.jpg" data-lightbox-title="Assorted Chocolate &amp; Keepsake Rose Bouquet" data-lightbox-caption="KitKat, Dairy Milk, Twix, Snickers, Galaxy, Bounty &amp; Fuse wrapped in matte black gold-trimmed sheets with lasting artificial red roses and a personal note card.">
+            <div class="product-img-wrap product-img-portrait">
+              <img src="assets/images/bouquet_1.jpg" alt="Custom chocolate bouquet with KitKat, Dairy Milk, Twix, Snickers, and everlasting red accent roses in black and gold wrapping" />
+              <span class="price-tag">From ₹499</span>
+              <button type="button" class="zoom-hint" aria-label="View Assorted Chocolate Bouquet photo larger">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span class="product-category">Chocolate &amp; Artificial Rose</span>
+              </div>
+              <h3>Grand Assorted Chocolate Bouquet</h3>
+              <p>Loaded with favourites like KitKat, Dairy Milk, Twix, Snickers, and Bounty in black-and-gold wrap with lasting satin-feel accents.</p>
+              <div class="product-card-actions">
+                <button type="button" class="btn btn-soft btn-sm js-select-bouquet" data-style="Grand Assorted Chocolate Bouquet">Choose This Bouquet</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-lightbox-src="assets/images/bouquet_2.jpg" data-lightbox-title="Dairy Milk Silk &amp; Classics Bouquet" data-lightbox-caption="An indulgent standing bouquet arranged with Dairy Milk Silk, 5 Star, KitKat, and Snickers in sleek gold-rimmed black wrap tied with a red satin bow.">
+            <div class="product-img-wrap product-img-portrait">
+              <img src="assets/images/bouquet_2.jpg" alt="Standing Dairy Milk Silk, 5 Star, KitKat, and Snickers chocolate bouquet tied with a red satin ribbon" />
+              <span class="price-tag">From ₹499</span>
+              <button type="button" class="zoom-hint" aria-label="View Dairy Milk Silk Bouquet photo larger">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span class="product-category">Zero Fresh Flowers</span>
+              </div>
+              <h3>Silk &amp; Classics Bouquet</h3>
+              <p>Dairy Milk Silk, Crispell, Snickers, KitKat, and 5 Star styled upright in a luxury black sleeve with a crimson satin bow.</p>
+              <div class="product-card-actions">
+                <button type="button" class="btn btn-soft btn-sm js-select-bouquet" data-style="Silk & Classics Chocolate Bouquet">Choose This Bouquet</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-lightbox-src="assets/images/bouquet_3.jpg" data-lightbox-title="Signature KitKat Wrap Bouquet" data-lightbox-caption="Minimal, bold aesthetic bouquet packed with KitKat bars inside structured matte black gold-edge paper rolls and finished with a Birthday satin ribbon.">
+            <div class="product-img-wrap product-img-portrait">
+              <img src="assets/images/bouquet_3.jpg" alt="Signature KitKat chocolate bouquet wrapped in matte black gold-edge paper rolls with red Happy Birthday ribbon" />
+              <span class="price-tag">From ₹499</span>
+              <button type="button" class="zoom-hint" aria-label="View Signature KitKat Bouquet photo larger">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span class="product-category">Minimal Aesthetic</span>
+              </div>
+              <h3>Signature KitKat Bouquet</h3>
+              <p>Sleek architectural wrapping in matte black and antique gold, filled with crisp KitKat bars and tied with a custom occasion ribbon.</p>
+              <div class="product-card-actions">
+                <button type="button" class="btn btn-soft btn-sm js-select-bouquet" data-style="Signature KitKat Bouquet">Choose This Bouquet</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Bouquet Customizer Bar (Starting price 499, description, Send on WhatsApp) -->
+        <div class="builder-panel bouquet-builder reveal" id="bouquet-builder" aria-labelledby="bouquet-builder-title">
+          <div class="builder-head">
+            <h3 id="bouquet-builder-title">Build Your Customised Bouquet</h3>
+            <p>All bouquets are custom-made without fresh flowers so your gift stays special. <strong>Starting price ₹499.</strong></p>
+          </div>
+
+          <form class="bouquet-form-grid" id="bouquet-form" novalidate>
+            <div class="builder-box">
+              <div class="builder-step">
+                <span class="step-index">1</span>
+                <label for="bouquet-style">Choose Gift Style &amp; Price</label>
+              </div>
+              <select id="bouquet-style" name="bouquetStyle" class="form-control">
+                <option value="Grand Assorted Chocolate Bouquet">Grand Assorted Chocolate Bouquet</option>
+                <option value="Silk & Classics Chocolate Bouquet">Silk &amp; Classics Chocolate Bouquet</option>
+                <option value="Signature KitKat Bouquet">Signature KitKat Bouquet</option>
+                <option value="Satin Ribbon Rose Bouquet">Satin Ribbon Rose Bouquet (No fresh flowers)</option>
+                <option value="Custom Accessories / Keepsake Bouquet">Custom Accessories / Keepsake Bouquet</option>
+              </select>
+
+              <div class="choice-grid bouquet-price-grid" role="radiogroup" aria-label="Bouquet starting price">
+                <button type="button" class="choice-pill active" data-bprice="499">₹499</button>
+                <button type="button" class="choice-pill" data-bprice="799">₹799</button>
+                <button type="button" class="choice-pill" data-bprice="999">₹999</button>
+                <button type="button" class="choice-pill" data-bprice="1499">₹1,499+</button>
+              </div>
+
+              <div class="input-group">
+                <span class="input-prefix">₹</span>
+                <input
+                  type="number"
+                  id="bouquet-custom-price"
+                  name="bouquetPrice"
+                  min="499"
+                  step="50"
+                  value="499"
+                  placeholder="499"
+                  aria-label="Custom bouquet budget in INR"
+                />
+              </div>
+              <p class="field-error" id="bouquet-price-error" role="alert" hidden>Minimum bouquet price is ₹499.</p>
+            </div>
+
+            <div class="builder-box">
+              <div class="builder-step">
+                <span class="step-index">2</span>
+                <label for="bouquet-description">Description</label>
+              </div>
+              <p class="box-hint">Tell us the chocolates, wrap colour, satin roses, occasion, and card note you want inside.</p>
+              <textarea
+                id="bouquet-description"
+                name="bouquetDescription"
+                class="form-control form-textarea"
+                rows="4"
+                placeholder="Example: Anniversary gift — black & gold wrap with red satin ribbon, Dairy Milk Silk + KitKat, and note: 'Forever Yours'."
+              ></textarea>
+              <div class="quick-adds" aria-label="Quick bouquet notes">
+                <button type="button" class="mini-chip js-bouquet-add" data-add="Black & gold wrap">+ Black &amp; gold</button>
+                <button type="button" class="mini-chip js-bouquet-add" data-add="Pastel pink wrap">+ Pastel pink</button>
+                <button type="button" class="mini-chip js-bouquet-add" data-add="Add LED fairy lights">+ Fairy lights</button>
+                <button type="button" class="mini-chip js-bouquet-add" data-add="Add custom name card">+ Name card</button>
+              </div>
+            </div>
+
+            <div class="builder-box builder-box-send">
+              <div class="builder-step">
+                <span class="step-index">3</span>
+                <span>Send on WhatsApp</span>
+              </div>
+              <div class="summary-preview" aria-live="polite">
+                <div class="summary-row">
+                  <span>Budget</span>
+                  <strong id="bouquet-sum-price">₹499</strong>
+                </div>
+                <div class="summary-row">
+                  <span>Style</span>
+                  <strong id="bouquet-sum-style">Grand Assorted Chocolate Bouquet</strong>
+                </div>
+                <div class="summary-note" id="bouquet-sum-desc">Non-fresh-flower everlasting bouquet custom made to order.</div>
+              </div>
+              <button type="submit" class="btn btn-whatsapp btn-block" id="bouquet-whatsapp-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.38-.15-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.51-.09.19-.14.31-.29.48-.14.17-.31.38-.44.51-.14.14-.29.3-.13.59.17.29.75 1.23 1.61 1.99 1.11.99 2.04 1.3 2.33 1.44.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/>
+                </svg>
+                Send on WhatsApp
+              </button>
+              <p class="tiny-guarantee">Handmade · Never wilts · Same-day local pickup available</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Customised Cups & Mugs -->
+    <section class="section" id="cups" aria-labelledby="cups-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 &nbsp;·&nbsp; Everyday Keepsakes</span>
+          <h2 id="cups-heading" class="section-title">Customised Cups &amp; Mugs</h2>
+          <p class="section-subtitle">
+            Turn your favourite photos, family memories, and birthday wishes into a mug they reach for every morning. For orders, tap <strong>WhatsApp Now</strong> below any design.
+          </p>
+        </div>
+
+        <div class="grid-3 reveal">
+          <article class="product-card" data-lightbox-src="assets/images/cup_1.jpg" data-lightbox-title="Birthday Photo &amp; Name Mug" data-lightbox-caption="Classic white glossy ceramic mug personalised with your loved one's photo, name, and custom birthday message.">
+            <div class="product-img-wrap product-img-mug">
+              <img src="assets/images/cup_1.jpg" alt="Custom white ceramic birthday photo mug with printed name and message" />
+              <button type="button" class="zoom-hint" aria-label="View Birthday Photo Mug larger">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span class="product-category">Personalised Print</span>
+              </div>
+              <h3>Birthday Photo &amp; Name Mug</h3>
+              <p>Crisp high-gloss photo wrap paired with elegant calligraphy name and custom birthday or anniversary wish.</p>
+              <div class="product-card-actions">
+                <a
+                  href="https://wa.me/917014514790?text=Hello%20Matrukripa%20Archies%20Gift%20Shop%2C%20I%20want%20to%20order%20a%20Custom%20Birthday%20Photo%20%26%20Name%20Mug."
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn-whatsapp btn-sm btn-block"
+                >
+                  WhatsApp Now
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-lightbox-src="assets/images/cup_2.jpg" data-lightbox-title="8-Photo Memory Collage Mug" data-lightbox-caption="Celebrate family snapshots, travel moments, or friendships with a clean wrap-around 8-photo collage coffee mug.">
+            <div class="product-img-wrap product-img-mug">
+              <img src="assets/images/cup_2.jpg" alt="Custom 8-photo family collage coffee mug with clean white ceramic finish" />
+              <button type="button" class="zoom-hint" aria-label="View 8-Photo Memory Collage Mug larger">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span class="product-category">Family Keepsake</span>
+              </div>
+              <h3>8-Photo Memory Collage Mug</h3>
+              <p>Wrap your favourite moments around a timeless white ceramic mug — ideal for parents, best friends, and anniversaries.</p>
+              <div class="product-card-actions">
+                <a
+                  href="https://wa.me/917014514790?text=Hello%20Matrukripa%20Archies%20Gift%20Shop%2C%20I%20want%20to%20order%20an%208-Photo%20Memory%20Collage%20Mug."
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn-whatsapp btn-sm btn-block"
+                >
+                  WhatsApp Now
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-lightbox-src="assets/images/cup_3.jpg" data-lightbox-title="5-Photo Featured Collage Mug" data-lightbox-caption="Features one large hero portrait on the front alongside four favourite memories along the side.">
+            <div class="product-img-wrap product-img-mug">
+              <img src="assets/images/cup_3.jpg" alt="Personalized 5-photo collage mug showing one large featured portrait and four smaller side photos" />
+              <button type="button" class="zoom-hint" aria-label="View 5-Photo Featured Collage Mug larger">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <div class="product-meta">
+                <span class="product-category">Custom Layout</span>
+              </div>
+              <h3>5-Photo Featured Collage Mug</h3>
+              <p>Highlights one hero portrait on the front with four smaller snapshots wrapped around the side — ready to gift in a box.</p>
+              <div class="product-card-actions">
+                <a
+                  href="https://wa.me/917014514790?text=Hello%20Matrukripa%20Archies%20Gift%20Shop%2C%20I%20want%20to%20order%20a%205-Photo%20Featured%20Collage%20Mug."
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn-whatsapp btn-sm btn-block"
+                >
+                  WhatsApp Now
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Inline WhatsApp CTA Bar for Cups -->
+        <div class="cta-strip reveal">
+          <div class="cta-strip-copy">
+            <h3>Want to print your own photos or message on a mug?</h3>
+            <p>Send us your pictures and text on WhatsApp — we share a preview before printing!</p>
+          </div>
+          <div class="cta-strip-form">
+            <input type="text" id="cup-custom-note" class="form-control" placeholder="Name / text to print (optional)" aria-label="Text to print on custom mug" />
+            <button type="button" class="btn btn-whatsapp" id="cup-order-btn">
+              For Order WhatsApp Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Business & Diaries -->
+    <section class="section section-alt" id="business" aria-labelledby="business-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 &nbsp;·&nbsp; Corporate &amp; Journals</span>
+          <h2 id="business-heading" class="section-title">Business &amp; Diaries</h2>
+          <p class="section-subtitle">
+            Sophisticated leather-finish diaries, executive pen gift boxes, and collector's themed journals — ideal for employee kits, client appreciation, promotions, and thoughtful desk gifts.
+          </p>
+        </div>
+
+        <!-- 4-Column Unique Pinterest Business/Diary Gallery -->
+        <div class="grid-4 reveal">
+          <article class="product-card product-card-compact" data-lightbox-src="assets/images/business_1.jpg" data-lightbox-title="Gold-Embossed Combination Lock Diary" data-lightbox-caption="Hardcover collector's journal with intricate gold foil embossing and a vintage brass combination lock clasp.">
+            <div class="product-img-wrap product-img-portrait">
+              <img src="assets/images/business_1.jpg" alt="Black and gold embossed hardcover Hogwarts themed diary with brass combination lock" />
+              <button type="button" class="zoom-hint" aria-label="View Gold-Embossed Lock Diary larger">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Lockable Journal</span>
+              <h3>Embossed Combination Lock Diary</h3>
+              <p>Gold-foiled collector's diary with a sturdy antique brass combination lock.</p>
+            </div>
+          </article>
+
+          <article class="product-card product-card-compact" data-lightbox-src="assets/images/business_2.jpg" data-lightbox-title="Themed Diary &amp; Quill Gift Box" data-lightbox-caption="Luxury presentation box with a brown embossed lock diary, feather quill pen, replacement nibs, ink bottle, and holder.">
+            <div class="product-img-wrap product-img-portrait">
+              <img src="assets/images/business_2.jpg" alt="Collector stationery gift box with brown lockable diary, vintage feather quill pen, ink bottle, and nibs" />
+              <button type="button" class="zoom-hint" aria-label="View Diary and Quill Gift Box larger">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Collector Set</span>
+              <h3>Diary &amp; Quill Box Set</h3>
+              <p>Brown leather-look lock journal paired with a vintage feather quill, nibs, and ink.</p>
+            </div>
+          </article>
+
+          <article class="product-card product-card-compact" data-lightbox-src="assets/images/business_3.jpg" data-lightbox-title="Classic Black Executive Diary &amp; Pen Set" data-lightbox-caption="Minimalist black leatherette diary with metallic clasp paired with a matching matte black executive pen in a rigid gift box. Custom branding and bulk orders available.">
+            <div class="product-img-wrap product-img-portrait">
+              <img src="assets/images/business_3.jpg" alt="Personalised black executive leather diary and matching pen gift set in presentation box" />
+              <button type="button" class="zoom-hint" aria-label="View Black Executive Diary and Pen Set larger">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Corporate Gifting</span>
+              <h3>Noir Executive Diary &amp; Pen</h3>
+              <p>Sleek black stitched diary with silver clasp and matching pen — ideal for bulk gifting.</p>
+            </div>
+          </article>
+
+          <article class="product-card product-card-compact" data-lightbox-src="assets/images/business_4.jpg" data-lightbox-title="Tan Leather Executive Notebook &amp; Pen" data-lightbox-caption="Warm tan stitched executive notebook with magnetic flap closure and matching metal pen in an ivory presentation tray.">
+            <div class="product-img-wrap product-img-portrait">
+              <img src="assets/images/business_4.jpg" alt="Warm brown executive leather notebook and matching pen in corporate gift box" />
+              <button type="button" class="zoom-hint" aria-label="View Tan Leather Executive Notebook larger">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Executive Edition</span>
+              <h3>Classic Tan Notebook &amp; Pen</h3>
+              <p>Refined tan notebook with flap closure and matching pen for clients and teams.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Required "Visit shop for exciting more diaries" Callout -->
+        <div class="visit-diaries-banner reveal">
+          <div class="visit-diaries-text">
+            <span class="section-eyebrow">In-Store Collection</span>
+            <h3>Visit shop for exciting more diaries</h3>
+            <p>Explore our full wall of lock diaries, leather journals, planners, themed stationery, and custom corporate hampers in person — bulk orders and name customisation available.</p>
+          </div>
+          <div class="visit-diaries-actions">
+            <a href="https://share.google/G06CcpV03eWVAb1Yt" target="_blank" rel="noopener" class="btn btn-primary">
+              Get Directions
+            </a>
+            <a
+              href="https://wa.me/917014514790?text=Hello%20Matrukripa%20Archies%20Gift%20Shop%2C%20I%20would%20like%20to%20enquire%20about%20diaries%20and%20corporate%20gifts."
+              target="_blank"
+              rel="noopener"
+              class="btn btn-outline"
+            >
+              Enquire for Bulk Orders
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR STORY -->
+    <section class="section section-story" id="our-story" aria-labelledby="story-heading">
+      <div class="container story-grid">
+        <div class="story-media reveal">
+          <img
+            src="assets/images/our_story_atelier.jpg"
+            alt="Gift wrapping table at Matrukripa Archies Gift Shop with linen ribbons, satin bouquet petals, embossed diaries, and wax-sealed hampers"
+          />
+        </div>
+
+        <div class="story-content reveal">
+          <span class="section-eyebrow">Our Story</span>
+          <h2 id="story-heading" class="section-title">Born from the joy of giving something truly unforgettable.</h2>
+          <p class="story-lead">
+            At <strong>Matrukripa Archies Gift Shop</strong> — home to <strong>Vedic Gift Hampers</strong> — we believe every gift is a quiet blessing wrapped in ribbon.
+          </p>
+          <p>
+            What began as a heartfelt neighbourhood gift gallery near Ranthambore Circle, Sawai Madhopur, grew from a simple promise: <em>no two celebrations are alike, so no two gifts should feel ordinary.</em> We noticed how quickly fresh flowers fade and how generic gift boxes sit forgotten. That inspired us to craft everlasting bouquets, personalised photo keepsakes, executive diaries, and layered occasion hampers that people treasure for years.
+          </p>
+          <p>
+            Whether you are surprising a partner on Valentine's Day, celebrating a parent's milestone anniversary, welcoming a friend's birthday, or thanking valued business clients, we listen to your story, honour your budget, and pack every piece with the warmth of home.
+          </p>
+
+          <div class="story-values">
+            <div>
+              <span class="value-title">Handcrafted With Heart</span>
+              <span class="value-sub">Every ribbon, tag &amp; note placed by hand</span>
+            </div>
+            <div>
+              <span class="value-title">Gifts That Last</span>
+              <span class="value-sub">Everlasting bouquets, mugs &amp; keepsakes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER: Contact Us, WhatsApp Direct Link & Google Map -->
+  <footer class="site-footer" id="contact" aria-label="Contact and location">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand & Summary -->
+        <div class="footer-brand-col">
+          <div class="brand footer-brand">
+            <span class="brand-monogram" aria-hidden="true">M</span>
+            <span class="brand-text">
+              <span class="brand-name">Matrukripa</span>
+              <span class="brand-sub">Archies Gift Shop</span>
+            </span>
+          </div>
+          <p class="footer-desc">
+            Vedic Gift Hampers presents handcrafted gift boxes, everlasting non-fresh-flower bouquets, personalised photo mugs, and business diaries for every occasion.
+          </p>
+          <ul class="footer-links-inline">
+            <li><a href="#hampers">Hampers</a></li>
+            <li><a href="#bouquets">Bouquets</a></li>
+            <li><a href="#cups">Cups</a></li>
+            <li><a href="#business">Business</a></li>
+            <li><a href="#our-story">Our Story</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Us -->
+        <div class="footer-contact-col">
+          <h3 class="footer-heading">Contact Us</h3>
+          <p class="footer-label">WhatsApp &amp; Phone Orders</p>
+          <a
+            href="https://wa.me/917014514790?text=Hello%20Matrukripa%20Archies%20Gift%20Shop%2C%20I%20would%20like%20to%20place%20an%20order."
+            target="_blank"
+            rel="noopener"
+            class="footer-wa-number"
+            id="footer-whatsapp-link"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.38-.15-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.51-.09.19-.14.31-.29.48-.14.17-.31.38-.44.51-.14.14-.29.3-.13.59.17.29.75 1.23 1.61 1.99 1.11.99 2.04 1.3 2.33 1.44.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/>
+            </svg>
+            +91 7014514790
+          </a>
+          <p class="footer-sublink">Tap to chat directly on WhatsApp · <a href="tel:+917014514790">Call now</a></p>
+
+          <div class="footer-address">
+            <p class="footer-label">Store Address</p>
+            <p>16-A, Housing Board Road, Near Ranthambore Circle,<br />Adinath Nagar, Sawai Madhopur – 322001, Rajasthan</p>
+            <p class="footer-hours">Open Daily: 10:00 AM – 9:00 PM</p>
+          </div>
+        </div>
+
+        <!-- Google Map -->
+        <div class="footer-map-col">
+          <h3 class="footer-heading">Find Us on Google Maps</h3>
+          <div class="map-card">
+            <iframe
+              title="Matrukripa Gifts and Archies Gallery on Google Maps"
+              src="https://maps.google.com/maps?q=Matrukripa+gifts+and+Archies+gallery+Sawai+Madhopur+Rajasthan&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="210"
+              style="border:0;"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+            <a
+              href="https://share.google/G06CcpV03eWVAb1Yt"
+              target="_blank"
+              rel="noopener"
+              class="map-card-link"
+              id="google-maps-link"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Open in Google Maps
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Matrukripa Archies Gift Shop · Vedic Gift Hampers. All rights reserved.</p>
+        <p>Handcrafted hampers &amp; everlasting bouquets in Sawai Madhopur.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/917014514790?text=Hello%20Matrukripa%20Archies%20Gift%20Shop%2C%20I%20would%20like%20to%20enquire%20about%20gifting."
+    target="_blank"
+    rel="noopener"
+    class="fab-whatsapp"
+    id="fab-whatsapp"
+    aria-label="Chat on WhatsApp with Matrukripa Archies Gift Shop"
+  >
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.38-.15-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.51-.09.19-.14.31-.29.48-.14.17-.31.38-.44.51-.14.14-.29.3-.13.59.17.29.75 1.23 1.61 1.99 1.11.99 2.04 1.3 2.33 1.44.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/>
+    </svg>
+  </a>
+
+  <!-- Image Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="lightbox-media">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-body">
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-caption"></p>
+        <a id="lightbox-wa" href="https://wa.me/917014514790" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">
+          Order Similar on WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
